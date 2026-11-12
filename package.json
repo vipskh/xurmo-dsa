@@ -1,0 +1,11 @@
+{
+  "name": "xurmo-dsa",
+  "private": true,
+  "type": "module",
+  "description": "DSA final project: top-k selection, merge sort versus a bounded min-heap (Xurmo photo search)",
+  "scripts": {
+    "test": "node --test test/topk.test.ts",
+    "bench": "node --max-old-space-size=4096 src/bench.ts",
+    "pipeline": "node --max-old-space-size=6144 src/pipeline.ts"
+  }
+}

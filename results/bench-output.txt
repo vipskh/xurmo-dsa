@@ -1,0 +1,25 @@
+median of 20 repeats per case
+
+Sweep A: time against n (k = 30, random scores)
+A n=   1000 k=    30 random     sort      0.319 ms   heap     0.074 ms   sort/heap = 4.3x
+A n=  10000 k=    30 random     sort      5.923 ms   heap     0.121 ms   sort/heap = 48.8x
+A n= 100000 k=    30 random     sort     75.868 ms   heap     1.151 ms   sort/heap = 65.9x
+A n=1000000 k=    30 random     sort    877.571 ms   heap     9.790 ms   sort/heap = 89.6x
+
+Sweep B: time against k (n = 100,000, random scores)
+B n= 100000 k=     1 random     sort     61.453 ms   heap     0.876 ms   sort/heap = 70.1x
+B n= 100000 k=    10 random     sort     64.149 ms   heap     1.152 ms   sort/heap = 55.7x
+B n= 100000 k=    30 random     sort    108.125 ms   heap     1.185 ms   sort/heap = 91.3x
+B n= 100000 k=   100 random     sort     63.079 ms   heap     1.169 ms   sort/heap = 54.0x
+B n= 100000 k=  1000 random     sort     50.074 ms   heap     1.742 ms   sort/heap = 28.7x
+B n= 100000 k= 10000 random     sort     46.813 ms   heap    12.534 ms   sort/heap = 3.7x
+B n= 100000 k=100000 random     sort     50.395 ms   heap    80.330 ms   sort/heap = 0.6x
+
+Sweep C: input order (k = 30)
+C n= 100000 k=    30 ascending  sort     19.881 ms   heap     7.886 ms   sort/heap = 2.5x
+C n= 100000 k=    30 descending sort     27.442 ms   heap     1.089 ms   sort/heap = 25.2x
+C n=1000000 k=    30 ascending  sort    286.020 ms   heap    63.855 ms   sort/heap = 4.5x
+C n=1000000 k=    30 descending sort    304.021 ms   heap    10.456 ms   sort/heap = 29.1x
+
+written results/results.csv (30 rows)
+exit: 0

@@ -1,0 +1,31 @@
+sweep,n,k,order,algorithm,median_ms,min_ms,max_ms,repeats
+A,1000,30,random,"merge sort + first k",0.3189,0.2740,41.0587,20
+A,1000,30,random,"bounded min-heap",0.0741,0.0529,5.5907,20
+A,10000,30,random,"merge sort + first k",5.9230,4.3314,22.3942,20
+A,10000,30,random,"bounded min-heap",0.1214,0.0962,1.7640,20
+A,100000,30,random,"merge sort + first k",75.8685,64.7188,188.6131,20
+A,100000,30,random,"bounded min-heap",1.1508,0.7143,3.8728,20
+A,1000000,30,random,"merge sort + first k",877.5710,793.8317,1992.0969,20
+A,1000000,30,random,"bounded min-heap",9.7901,6.7958,29.2409,20
+B,100000,1,random,"merge sort + first k",61.4527,56.2349,74.0296,20
+B,100000,1,random,"bounded min-heap",0.8764,0.6873,3.7734,20
+B,100000,10,random,"merge sort + first k",64.1491,54.8692,129.8526,20
+B,100000,10,random,"bounded min-heap",1.1524,0.6780,2.5871,20
+B,100000,30,random,"merge sort + first k",108.1247,88.0978,236.9553,20
+B,100000,30,random,"bounded min-heap",1.1846,0.8183,18.3896,20
+B,100000,100,random,"merge sort + first k",63.0794,47.5827,88.1591,20
+B,100000,100,random,"bounded min-heap",1.1688,0.7339,2.4659,20
+B,100000,1000,random,"merge sort + first k",50.0735,45.5114,74.2096,20
+B,100000,1000,random,"bounded min-heap",1.7424,1.6076,2.3497,20
+B,100000,10000,random,"merge sort + first k",46.8134,40.4457,52.5130,20
+B,100000,10000,random,"bounded min-heap",12.5337,9.5533,22.6160,20
+B,100000,100000,random,"merge sort + first k",50.3953,43.1702,78.2186,20
+B,100000,100000,random,"bounded min-heap",80.3298,71.4954,108.3531,20
+C,100000,30,ascending,"merge sort + first k",19.8812,16.8850,279.3274,20
+C,100000,30,ascending,"bounded min-heap",7.8861,5.4304,14.7210,20
+C,100000,30,descending,"merge sort + first k",27.4422,18.5073,297.3437,20
+C,100000,30,descending,"bounded min-heap",1.0894,0.6776,5.6469,20
+C,1000000,30,ascending,"merge sort + first k",286.0204,226.3149,895.3164,20
+C,1000000,30,ascending,"bounded min-heap",63.8555,58.9254,108.2014,20
+C,1000000,30,descending,"merge sort + first k",304.0206,235.2039,605.3355,20
+C,1000000,30,descending,"bounded min-heap",10.4557,7.8751,15.5666,20

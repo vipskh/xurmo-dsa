@@ -1,0 +1,6 @@
+n=   1000 ads (   3000 vectors)  decode     20.3 ms   score    31.5 ms   select: native sort    0.93 ms | own merge sort    0.64 ms | heap   0.46 ms   -> selection is 1.8% of a search with the native sort
+n=  10000 ads (  30000 vectors)  decode    152.2 ms   score    45.8 ms   select: native sort    9.41 ms | own merge sort    6.43 ms | heap   0.60 ms   -> selection is 4.5% of a search with the native sort
+n= 100000 ads ( 300000 vectors)  decode   1389.5 ms   score   364.3 ms   select: native sort   89.36 ms | own merge sort   56.11 ms | heap   0.93 ms   -> selection is 4.8% of a search with the native sort
+
+written results/pipeline.csv
+exit: 0
